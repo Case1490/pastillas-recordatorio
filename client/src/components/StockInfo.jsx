@@ -2,6 +2,7 @@ import { Pill, AlertTriangle, RefreshCw } from "lucide-react";
 
 // Se agrega onRefillClick para abrir el modal
 const StockInfo = ({ stockActual, umbralAlerta, onRefillClick }) => {
+  const stock = Number(stockActual) || 0;
   const stockNormalColor = "#4ADE80"; // Verde menta
   const stockAlertColor = "#F87171"; // Rojo suave
 
@@ -52,7 +53,7 @@ const StockInfo = ({ stockActual, umbralAlerta, onRefillClick }) => {
             className="text-5xl font-extrabold"
             style={{ color: stockColor }}
           >
-            {stockActual % 1 === 0 ? stockActual : stockActual.toFixed(1)}
+            {stock % 1 === 0 ? stock : stock.toFixed(1)}
           </span>
           <span className="text-sm text-gray-500">pastillas</span>
         </div>

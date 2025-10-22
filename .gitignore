@@ -1,0 +1,14 @@
+# Ignorar node_modules en todo el proyecto
+node_modules/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+.env
+
+# Archivos de build o dist
+dist/
+build/
